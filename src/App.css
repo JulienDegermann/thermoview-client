@@ -1,0 +1,39 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.App-header h1 {
+  color: #61dafb;
+  margin-bottom: 1rem;
+}
+
+.App-header p {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.status {
+  background-color: #1a1a1a;
+  padding: 1rem;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+.status p {
+  margin: 0;
+  color: #ffffff;
+}
+
+#api-status {
+  font-weight: bold;
+  color: #61dafb;
+} 
